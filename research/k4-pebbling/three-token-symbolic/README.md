@@ -1,0 +1,9 @@
+# Complete symbolic three-token outcome model
+
+For every odd k≥5, this model classifies every four-pile position whose four quotients on division by k+1 sum to three. It covers all totals and both turn parities. The direct Lean proof of the narrower 7k+1 boundary is in the adjacent `three-token-boundary` directory. The full model here has been checked symbolically with Z3.
+
+For each pile retain its residual and token count. Sort the four pairs by ascending residual, breaking ties by ascending token count. Let r₀≤r₁≤r₂≤r₃ be their residuals. Use the four token counts to choose one of the 20 rows in `model.json`. At a leaf, true denotes a losing position and false denotes a winning one. An internal node contains `[test,yes,no]`. For a test `[coefficients,t]` with integer t, compare the scalar product of the coefficients with `(k,r₀,r₁,r₂,r₃)` to t using ≤. For a test `[coefficients,"E"]`, the scalar product with `(r₀,r₁,r₂,r₃)` must be even.
+
+The trees were inferred from exact finite game data and then tested independently against the complete symbolic recurrence. In each row the checker asks for a position where the model says “losing” and some move reaches a losing child, or where the model says “winning” and every move reaches a winning child. A move with a nonzero recipient residual leads to another row of the model. A zero residual reduces the token count to two, where the adjacent `two-tokens` directory supplies the kernel-checked outcomes. Every move reduces total by exactly one, so the recurrence fixes the outcome uniquely by induction. Z3 returned `unsat` in all 20 universal integer checks.
+
+Install `z3-solver` and run `python verify.py`. The verifier reads the published JSON model and uses Python’s standard library and Z3. No training data or model fitting is required.
