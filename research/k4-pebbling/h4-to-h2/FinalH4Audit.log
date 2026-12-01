@@ -1,0 +1,5 @@
+h4_of_cases all_cases : OMA.R_oeis_a347637_R1.H4
+'PebbleH4.all_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PebbleH4.high_base_of_7k1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PebbleH4.ourH2_of_H3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PebbleSeven.classification7' depends on axioms: [propext, Classical.choice, Quot.sound]

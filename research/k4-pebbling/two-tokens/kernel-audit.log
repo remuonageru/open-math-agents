@@ -1,0 +1,6 @@
+'ExactTwo.col_loses_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactTwo.split_loses_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m17.667s
+user	0m4.936s
+sys	0m3.690s
