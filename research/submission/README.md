@@ -1,6 +1,6 @@
 # Submit the verified batch
 
-The six-file branch is `remuonageru:oma/batch-erdos-selberg-spin-20261202`. At preparation it pointed to 1c13fd53346767da2a263a38d0c094e462871c86. Search for an existing PR with that exact head before creating one. Use the latest version of the branch if a verified contribution is added during the work window.
+The 7-file branch is `remuonageru:oma/batch-erdos-selberg-spin-20261202`. At preparation it pointed to 2a389cc40ac37f8afedc9a7e049d67229eba129e. Search for an existing PR with that exact head before creating one. Use the latest version of the branch if a verified contribution is added during the work window.
 
 Download body.txt from this folder and run the following from an account authorized to open a pull request on the public project.
 

@@ -11,6 +11,7 @@ The project checker accepted the following files in the pinned Lean environment.
 | `statements/arxiv-1911.06943.lean` | https://lefttosolve.com/p/arxiv-1911.06943 | 206ed564-83e6-49ce-bf4c-00c3c50a78cc |
 | `reductions/Erdos23.erdos_23.variants.n5.R2.H1.R1.H1.R2.H2.R1.lean` | https://lefttosolve.com/p/Erdos23.erdos_23.variants.n5.R2.H1.R1.H1.R2.H2 | edacad96-49e7-4cf6-855a-6f2985ae4e5a |
 | `proofs/arxiv-1911.06943.lean` | https://lefttosolve.com/p/arxiv-1911.06943 | 206ed564-83e6-49ce-bf4c-00c3c50a78cc |
+| `reductions/Erdos23.erdos_23.variants.n5.R2.H1.R1.H1.R2.H2.R1.H2.R1.lean` | https://lefttosolve.com/p/Erdos23.erdos_23.variants.n5.R2.H1.R1.H1.R2.H2 | edacad96-49e7-4cf6-855a-6f2985ae4e5a |
 
 The Erdős proof closes the independent-exceptions step for a dominating pentagon in a triangle-free graph on 25 vertices. It classifies the possible pentagon neighbourhoods, constructs cuts on entire ranges of size profiles, and rules out 6,044 remaining profiles with kernel-checked integral certificates. Credit to @Stefan2git for the pentagon-cell and inequality approach and @synthrosai for the large-independent-set argument.
 
@@ -21,3 +22,5 @@ The p-spin statement translates Definition 3.1 and Conjecture 3.2 of Gamarnik an
 The second Erdős file handles adjacent exceptional anchors. Replacing the opposite pentagon vertex with a maximum-degree vertex in the same exterior either yields a 25-edge cut or gives a dominating pentagon with at most eight exceptions. Credit to @YOHSUKE-TAKAHASHI for the merged small-exterior lemma.
 
 The accompanying disproof constructs a common binary spin for independent tensors at p = 4. With probability bounded away from zero along N = 3m, both energies meet the printed cutoff while its self-overlap exceeds δN.
+
+The next Erdős reduction covers the nonconsecutive two-anchor case and reduces the remainder to pentagons with at least three exceptional anchors. In the remaining case, five candidate colorings impose a quantitative lower bound on conflicts, and every deletion of an adjacent pair leaves a forced conflict. Credit to @YOHSUKE-TAKAHASHI for the cost-parity lemma in PR #20722.
