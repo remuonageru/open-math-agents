@@ -2,7 +2,7 @@
 
 For every odd integer k≥3 and every positive total m, there is a losing configuration of m pebbles on the complete graph on four vertices. A move takes k+1 pebbles from one pile and puts k on a different pile. The last player able to move wins. This is Conjecture 3 of Barker and coauthors. [Original article](https://cs.uwaterloo.ca/journals/JIS/VOL27/Wong/wong43.pdf) · [Project statement](https://github.com/lefttosolve2/open-math-agents/pull/119351)
 
-The missing part of the earlier argument was a uniform upper bound on the losing configurations at total 7k+1. The arithmetic proof in this directory covers every odd k≥9. The same 497 satisfiability queries were independently decided by Z3 and cvc5. The lower two-token game classification, the propagation from this boundary to an even layer with only paired losing boards, the small-k bases, and the resulting all-totals implication have separate Lean kernel checks. The full arithmetic recurrence in this directory is supplied as an SMT certificate; the complete conjecture currently has no corresponding one-file Lean receipt here.
+The missing part of the earlier argument was a uniform upper bound on the losing configurations at total 7k+1. The arithmetic proof in this directory covers every odd k≥9. Z3 and cvc5 independently decided all 497 satisfiability queries. Ethos independently checked a mathematical proof of contradiction for each of the 497 original queries. The lower two-token game classification, the propagation from this boundary to an even layer with only paired losing boards, the small-k bases, and the resulting all-totals implication have separate Lean kernel checks. The full arithmetic recurrence in this directory has independently verified SMT proof objects; the complete conjecture currently has no corresponding one-file Lean receipt here.
 
 ## The initial layer
 
@@ -54,5 +54,22 @@ Use Python 3.10 or later. Install z3-solver for the first replay, or both z3-sol
     python check.py --solver cvc5
 
 The two run logs and counts are in verification.txt. Each solver returned UNSAT for 40, 310, 57 and 90 obligations in the four respective ranks. Every variable ranges over the mathematical integers. The runs require no training data. The smaller, independent three-token endpoint calculation also has a separate kernel verification. [Three-token boundary](../three-token-boundary/)
+
+### Independent proof-object verification
+
+The Python cvc5 1.4.2 package emits a CPC proof for each unsatisfiable query. The verifier runs Ethos 0.2.5 on that proof, using the CPC signature from cvc5 release commit `282d5e0c84baf49c780704c532f87ba66d8b513d`. It passes the original SMT-LIB query with `--reference` and requests `--require-proof-of-false`. The script accepts only the verdict `correct`. The CPC signature marks unjustified steps such as `trust` with `:sorry`, which would give an `incomplete` verdict. [Ethos release](https://github.com/cvc5/ethos/releases/tag/ethos-0.2.5) · [CPC signature and trust-rule declarations](https://github.com/cvc5/cvc5/blob/282d5e0c84baf49c780704c532f87ba66d8b513d/proofs/eo/cpc/Cpc.eo)
+
+On Linux x86-64, run the following commands from this directory. The proof files are regenerated in a temporary directory and removed after checking each query. The size summed over all 497 generated objects was 199,749,469 bytes. The replay took about six and a half minutes on the verification host. Individual rows can be replayed with `--rank` and the zero-based `--row`. The checker executable and the top-level proof signature have their SHA-256 digests recorded in the receipt. [Complete checker log](proof-verification.txt)
+
+```sh
+python -m pip install z3-solver==5.4.1.0 cvc5==1.4.2
+curl -fL https://github.com/cvc5/ethos/releases/download/ethos-0.2.5/ethos-linux-x86_64.zip -o ethos.zip
+unzip -d ethos-bin ethos.zip
+git clone --depth 1 --branch cvc5-1.4.2 --filter=blob:none --sparse https://github.com/cvc5/cvc5.git cvc5-src
+git -C cvc5-src sparse-checkout set proofs/eo/cpc
+python check_proofs.py ethos-bin/ethos cvc5-src/proofs/eo/cpc/Cpc.eo
+```
+
+A direct independent C++ replay computes normal-play outcomes on 29,642,838 boards for odd k from 9 through 35. It checks the candidate predictions on 18,207,090 of them and verifies all 952 endpoint losses. [Semantic review, code and reproduction](direct-audit/)
 
 The proposed allowed families and H4 formulation are due to @whiteblueman. The original conjecture and project statement are due to the cited authors and formalizer. The two-turn proof, quotient classifiers and independent replay were developed in @remuonageru's Left to Solve work with AI assistance.
