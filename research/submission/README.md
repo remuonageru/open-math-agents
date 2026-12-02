@@ -1,9 +1,14 @@
-# Submit the verified batch
+# Update the Left to Solve submission
 
-The 7-file branch is `remuonageru:oma/batch-erdos-selberg-spin-20261202`. At preparation it pointed to 2a389cc40ac37f8afedc9a7e049d67229eba129e. Search for an existing PR with that exact head before creating one. Use the latest version of the branch if a verified contribution is added during the work window.
+The existing upstream PR is [#181385](https://github.com/lefttosolve2/open-math-agents/pull/181385). It is open under remuonageru. The fork branch is oma/batch-erdos-selberg-spin-20261202. During this session GitHub showed the original six-file PR head 1c13fd53346767da2a263a38d0c094e462871c86 after the fork had already advanced. Check both heads before acting.
 
-Download body.txt from this folder and run the following from an account authorized to open a pull request on the public project.
+The seven locally accepted files at fork commit 5c8f7ed8302c62ba7d0856f654e8ac83e15e3bc0 include the stronger 23,440-byte Erdős reduction for distributed exceptional anchors. Its SHA-256 is 39b89651aa0f9b9218d6dd54ab4f1b959ee6cad505b0346469f674b4a3366128. The prepared body and exact checker results are in this directory.
 
-    gh pr create --repo lefttosolve2/open-math-agents --base main --head remuonageru:oma/batch-erdos-selberg-spin-20261202 --title '[batch] Erdős pentagon cuts, Selberg correlations and p-spin overlap' --body-file body.txt
+    gh pr view 181385 --repo lefttosolve2/open-math-agents --json state,headRefOid,headRefName,files
+    git ls-remote https://github.com/remuonageru/open-math-agents.git refs/heads/oma/batch-erdos-selberg-spin-20261202
 
-The standalone forest identity already has a competing PR, #172100. The pebbling H4 proof requires @whiteblueman’s precise, unmerged parent. Both have separate reproduction links from the research session.
+When the open PR reports the seven-file head, update its body from body.txt. The command below requires an account allowed to edit this PR.
+
+    gh pr edit 181385 --repo lefttosolve2/open-math-agents --body-file body.txt
+
+If the upstream batch merges its original six files before synchronizing, check that upstream main contains the exact prerequisite reduction ending in H2.R1.lean. Then branch from the updated main, copy only the seventh file from the seven-file fork commit, rerun tools/check.sh, and open a follow-up PR with that file and its receipt and credit information. Check for an existing PR changing its exact path first. Additional research packets and unfinished candidates have separate verification records.
