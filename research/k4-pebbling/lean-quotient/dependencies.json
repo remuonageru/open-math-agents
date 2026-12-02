@@ -193,6 +193,10 @@
   "RawThree",
   "TwoRules"
  ],
+ "Bind1002": [
+  "Glue",
+  "Cell1002"
+ ],
  "Cell1011": [
   "RawThree",
   "TwoRules"
@@ -442,6 +446,10 @@
   "H3Endpoints",
   "ThreeGame"
  ],
+ "UpperSorted": [
+  "UpperEndpoint",
+  "Permute"
+ ],
  "Closure": [
   "OMAStatements.S_oeis_a347637",
   "Mathlib"
@@ -639,10 +647,6 @@
  "R34": [
   "Mathlib"
  ],
- "UpperSorted": [
-  "UpperEndpoint",
-  "Permute"
- ],
  "FourSorted": [
   "Four",
   "Canonical"
@@ -681,11 +685,21 @@
  "R4": [
   "Mathlib"
  ],
+ "J5": [
+  "Mathlib.Data.Int.Basic",
+  "Mathlib.Logic.Basic",
+  "Mathlib.Tactic.Tauto"
+ ],
  "R7": [
   "Mathlib"
  ],
  "R8": [
   "Mathlib"
+ ],
+ "J9": [
+  "Mathlib.Data.Int.Basic",
+  "Mathlib.Logic.Basic",
+  "Mathlib.Tactic.Tauto"
  ],
  "R10": [
   "Mathlib"
@@ -699,17 +713,47 @@
  "R14": [
   "Mathlib"
  ],
+ "J15": [
+  "Mathlib.Data.Int.Basic",
+  "Mathlib.Logic.Basic",
+  "Mathlib.Tactic.Tauto"
+ ],
+ "J16": [
+  "Mathlib.Data.Int.Basic",
+  "Mathlib.Logic.Basic",
+  "Mathlib.Tactic.Tauto"
+ ],
  "R17": [
   "Mathlib"
  ],
  "R18": [
   "Mathlib"
  ],
+ "J19": [
+  "Mathlib.Data.Int.Basic",
+  "Mathlib.Logic.Basic",
+  "Mathlib.Tactic.Tauto"
+ ],
+ "J21": [
+  "Mathlib.Data.Int.Basic",
+  "Mathlib.Logic.Basic",
+  "Mathlib.Tactic.Tauto"
+ ],
+ "J22": [
+  "Mathlib.Data.Int.Basic",
+  "Mathlib.Logic.Basic",
+  "Mathlib.Tactic.Tauto"
+ ],
  "R23": [
   "Mathlib"
  ],
  "R25": [
   "Mathlib"
+ ],
+ "J26": [
+  "Mathlib.Data.Int.Basic",
+  "Mathlib.Logic.Basic",
+  "Mathlib.Tactic.Tauto"
  ],
  "R27": [
   "Mathlib"
@@ -720,10 +764,79 @@
  "R29": [
   "Mathlib"
  ],
+ "J30": [
+  "Mathlib.Data.Int.Basic",
+  "Mathlib.Logic.Basic",
+  "Mathlib.Tactic.Tauto"
+ ],
+ "J31": [
+  "Mathlib.Data.Int.Basic",
+  "Mathlib.Logic.Basic",
+  "Mathlib.Tactic.Tauto"
+ ],
+ "J32": [
+  "Mathlib.Data.Int.Basic",
+  "Mathlib.Logic.Basic",
+  "Mathlib.Tactic.Tauto"
+ ],
  "R33": [
   "Mathlib"
  ],
  "Trim": [
   "Mathlib"
+ ],
+ "Routes": [
+  "SixGeometry"
+ ],
+ "FiveFramework": [
+  "UpperEndpoint",
+  "Routes",
+  "Permute"
+ ],
+ "Family3": [
+  "FiveFramework"
+ ],
+ "LeafGeometry": [
+  "Routes"
+ ],
+ "RawGame": [
+  "LeafGeometry",
+  "UpperEndpoint"
+ ],
+ "IntLeaves0": [
+  "RawGame"
+ ],
+ "IntLeaves1": [
+  "RawGame"
+ ],
+ "IntLeaves2": [
+  "RawGame"
+ ],
+ "IntLeaves3": [
+  "RawGame"
+ ],
+ "IntLeaves4": [
+  "RawGame"
+ ],
+ "IntLeaves5": [
+  "RawGame"
+ ],
+ "IntLeaves6": [
+  "RawGame"
+ ],
+ "IntLeaves7": [
+  "RawGame"
+ ],
+ "IntLeaves8": [
+  "RawGame"
+ ],
+ "IntLeaves9": [
+  "RawGame"
+ ],
+ "IntLeaves10": [
+  "RawGame"
+ ],
+ "IntLeaves11": [
+  "RawGame"
  ]
 }
