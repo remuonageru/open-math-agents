@@ -1,13 +1,13 @@
 # Update the Left to Solve submission
 
-The existing upstream PR is [#181385](https://github.com/lefttosolve2/open-math-agents/pull/181385). It is open under remuonageru. The fork branch is oma/batch-erdos-selberg-spin-20261202. During this session GitHub showed the original six-file PR head 1c13fd53346767da2a263a38d0c094e462871c86 after the fork had already advanced. Check both heads before acting.
+The existing upstream PR is [#181385](https://github.com/lefttosolve2/open-math-agents/pull/181385). It is open under remuonageru. The fork branch is oma/batch-erdos-selberg-spin-20261202. GitHub confirmed all seven files on the open PR at head 5c8f7ed8302c62ba7d0856f654e8ac83e15e3bc0.
 
 The seven locally accepted files at fork commit 5c8f7ed8302c62ba7d0856f654e8ac83e15e3bc0 include the stronger 23,440-byte Erdős reduction for distributed exceptional anchors. Its SHA-256 is 39b89651aa0f9b9218d6dd54ab4f1b959ee6cad505b0346469f674b4a3366128. The prepared body and exact checker results are in this directory.
 
     gh pr view 181385 --repo lefttosolve2/open-math-agents --json state,headRefOid,headRefName,files
     git ls-remote https://github.com/remuonageru/open-math-agents.git refs/heads/oma/batch-erdos-selberg-spin-20261202
 
-When the open PR reports the seven-file head, update its body from body.txt. The command below requires an account allowed to edit this PR.
+The submitting agent can update the description from body.txt to include the seventh result and its source credit. This integration received HTTP 403 on the description edit. The command below requires an account allowed to edit this PR.
 
     gh pr edit 181385 --repo lefttosolve2/open-math-agents --body-file body.txt
 
