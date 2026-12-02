@@ -1,0 +1,729 @@
+{
+ "PeerReduction": [
+  "OMAStatements.S_oeis_a347637",
+  "Mathlib"
+ ],
+ "Quotient": [
+  "PeerReduction"
+ ],
+ "Induction": [
+  "Quotient"
+ ],
+ "TwoRules": [
+  "Mathlib"
+ ],
+ "ArithC0": [
+  "TwoRules"
+ ],
+ "ArithC": [
+  "ArithC0"
+ ],
+ "ArithS0": [
+  "TwoRules"
+ ],
+ "ArithS1": [
+  "TwoRules"
+ ],
+ "ArithS": [
+  "ArithS0",
+  "ArithS1"
+ ],
+ "Lift": [
+  "OMAStatements.S_oeis_a347637",
+  "Mathlib.Tactic"
+ ],
+ "Symmetry": [
+  "OMAStatements.S_oeis_a347637",
+  "Mathlib.Tactic"
+ ],
+ "TwoMoves": [
+  "TwoRules",
+  "Lift",
+  "Symmetry"
+ ],
+ "Mirror": [
+  "Lift"
+ ],
+ "Backward": [
+  "Mirror"
+ ],
+ "OneToken": [
+  "Backward"
+ ],
+ "TwoGame": [
+  "ArithC",
+  "ArithS",
+  "TwoMoves",
+  "OneToken"
+ ],
+ "RankTwo": [
+  "Induction",
+  "TwoGame"
+ ],
+ "RawThree": [
+  "Mathlib"
+ ],
+ "Canonical": [
+  "Induction",
+  "RawThree"
+ ],
+ "Gaps": [
+  "RankTwo",
+  "Canonical"
+ ],
+ "Permute": [
+  "RankTwo",
+  "Canonical"
+ ],
+ "Compile": [
+  "Gaps",
+  "Permute"
+ ],
+ "Compress": [
+  "Gaps"
+ ],
+ "Glue": [
+  "Compile",
+  "Compress"
+ ],
+ "Cell0003": [
+  "RawThree",
+  "TwoRules"
+ ],
+ "Bind0003": [
+  "Glue",
+  "Cell0003"
+ ],
+ "All0003": [
+  "Bind0003"
+ ],
+ "Cell0012": [
+  "RawThree",
+  "TwoRules"
+ ],
+ "Bind0012": [
+  "Glue",
+  "Cell0012"
+ ],
+ "All0012": [
+  "Bind0012"
+ ],
+ "Cell0021": [
+  "RawThree",
+  "TwoRules"
+ ],
+ "Bind0021": [
+  "Glue",
+  "Cell0021"
+ ],
+ "All0021": [
+  "Bind0021"
+ ],
+ "Cell0030": [
+  "RawThree",
+  "TwoRules"
+ ],
+ "Bind0030": [
+  "Glue",
+  "Cell0030"
+ ],
+ "All0030": [
+  "Bind0030"
+ ],
+ "Cell0102": [
+  "RawThree",
+  "TwoRules"
+ ],
+ "Bind0102": [
+  "Glue",
+  "Cell0102"
+ ],
+ "All0102": [
+  "Bind0102"
+ ],
+ "Cell0111": [
+  "RawThree",
+  "TwoRules"
+ ],
+ "Cell0120": [
+  "RawThree",
+  "TwoRules"
+ ],
+ "Bind0120": [
+  "Glue",
+  "Cell0120"
+ ],
+ "All0120": [
+  "Bind0120"
+ ],
+ "Cell0201": [
+  "RawThree",
+  "TwoRules"
+ ],
+ "Bind0201": [
+  "Glue",
+  "Cell0201"
+ ],
+ "All0201": [
+  "Bind0201"
+ ],
+ "Cell0210": [
+  "RawThree",
+  "TwoRules"
+ ],
+ "Bind0210": [
+  "Glue",
+  "Cell0210"
+ ],
+ "All0210": [
+  "Bind0210"
+ ],
+ "Cell0300": [
+  "RawThree",
+  "TwoRules"
+ ],
+ "Bind0300": [
+  "Glue",
+  "Cell0300"
+ ],
+ "All0300": [
+  "Bind0300"
+ ],
+ "Cell1002": [
+  "RawThree",
+  "TwoRules"
+ ],
+ "Cell1011": [
+  "RawThree",
+  "TwoRules"
+ ],
+ "Bind1011": [
+  "Glue",
+  "Cell1011"
+ ],
+ "All1011": [
+  "Bind1011"
+ ],
+ "Cell1020": [
+  "RawThree",
+  "TwoRules"
+ ],
+ "Bind1020": [
+  "Glue",
+  "Cell1020"
+ ],
+ "All1020": [
+  "Bind1020"
+ ],
+ "Cell1101": [
+  "RawThree",
+  "TwoRules"
+ ],
+ "Bind1101": [
+  "Glue",
+  "Cell1101"
+ ],
+ "All1101": [
+  "Bind1101"
+ ],
+ "Cell1110": [
+  "RawThree",
+  "TwoRules"
+ ],
+ "Bind1110": [
+  "Glue",
+  "Cell1110"
+ ],
+ "All1110": [
+  "Bind1110"
+ ],
+ "Cell1200": [
+  "RawThree",
+  "TwoRules"
+ ],
+ "Bind1200": [
+  "Glue",
+  "Cell1200"
+ ],
+ "All1200": [
+  "Bind1200"
+ ],
+ "Cell2001": [
+  "RawThree",
+  "TwoRules"
+ ],
+ "Bind2001": [
+  "Glue",
+  "Cell2001"
+ ],
+ "All2001": [
+  "Bind2001"
+ ],
+ "Cell2010": [
+  "RawThree",
+  "TwoRules"
+ ],
+ "Bind2010": [
+  "Glue",
+  "Cell2010"
+ ],
+ "All2010": [
+  "Bind2010"
+ ],
+ "Cell2100": [
+  "RawThree",
+  "TwoRules"
+ ],
+ "Bind2100": [
+  "Glue",
+  "Cell2100"
+ ],
+ "All2100": [
+  "Bind2100"
+ ],
+ "Cell3000": [
+  "RawThree",
+  "TwoRules"
+ ],
+ "Bind3000": [
+  "Glue",
+  "Cell3000"
+ ],
+ "All3000": [
+  "Bind3000"
+ ],
+ "ThreeGame": [
+  "Permute"
+ ],
+ "H4Core": [
+  "Mathlib"
+ ],
+ "H4Sort": [
+  "H4Core"
+ ],
+ "H4Equiv": [
+  "H4Sort"
+ ],
+ "H4Bridge": [
+  "H4Core",
+  "OMAStatements.S_oeis_a347637"
+ ],
+ "Common": [
+  "H4Equiv",
+  "H4Bridge"
+ ],
+ "KernelRows": [
+  "Common"
+ ],
+ "Four": [
+  "KernelRows"
+ ],
+ "High": [
+  "Common"
+ ],
+ "Q3Base": [
+  "H4Core",
+  "TwoRules"
+ ],
+ "Q3R0": [
+  "Q3Base"
+ ],
+ "Q3R1": [
+  "Q3Base"
+ ],
+ "Q3R2": [
+  "Q3Base"
+ ],
+ "Q3R3": [
+  "Q3Base"
+ ],
+ "Q3R4": [
+  "Q3Base"
+ ],
+ "Q3R5": [
+  "Q3Base"
+ ],
+ "Q3R6": [
+  "Q3Base"
+ ],
+ "Q3R7": [
+  "Q3Base"
+ ],
+ "Q3R8": [
+  "Q3Base"
+ ],
+ "Q3R9": [
+  "Q3Base"
+ ],
+ "Q3R10": [
+  "Q3Base"
+ ],
+ "Q3R11": [
+  "Q3Base"
+ ],
+ "Q3R12": [
+  "Q3Base"
+ ],
+ "Q3Block12": [
+  "Q3R12"
+ ],
+ "Q3Block16": [
+  "Q3Base"
+ ],
+ "Q3Block20": [
+  "Q3Base"
+ ],
+ "Q3Block24": [
+  "Q3Base"
+ ],
+ "Q3Rows": [
+  "Q3R0",
+  "Q3R1",
+  "Q3R2",
+  "Q3R3",
+  "Q3R4",
+  "Q3R5",
+  "Q3R6",
+  "Q3R7",
+  "Q3R8",
+  "Q3R9",
+  "Q3R10",
+  "Q3R11",
+  "Q3Block12",
+  "Q3Block16",
+  "Q3Block20",
+  "Q3Block24"
+ ],
+ "SevenKPart": [
+  "Backward"
+ ],
+ "Q3Game": [
+  "Q3Base",
+  "H4Equiv",
+  "SevenKPart",
+  "OneToken",
+  "Symmetry"
+ ],
+ "Q3Lower": [
+  "Q3Game",
+  "TwoGame"
+ ],
+ "Q3OrbitShape": [
+  "OMAStatements.S_oeis_a347637"
+ ],
+ "Q3BoundaryWin": [
+  "Q3Game",
+  "Q3OrbitShape",
+  "H4Bridge"
+ ],
+ "Q3Orbit": [
+  "Q3OrbitShape",
+  "H4Core",
+  "OMAStatements.S_oeis_a347637"
+ ],
+ "ThreeTied": [
+  "SevenKPart",
+  "Symmetry"
+ ],
+ "ThreeExact": [
+  "Q3Rows",
+  "Q3Lower",
+  "Q3BoundaryWin",
+  "Q3Orbit",
+  "ThreeTied"
+ ],
+ "H3Endpoints": [
+  "Four",
+  "High",
+  "ThreeExact",
+  "Induction"
+ ],
+ "UpperEndpoint": [
+  "H3Endpoints",
+  "ThreeGame"
+ ],
+ "Closure": [
+  "OMAStatements.S_oeis_a347637",
+  "Mathlib"
+ ],
+ "H4Affine": [
+  "H4Sort"
+ ],
+ "H4Verify": [
+  "H4Affine"
+ ],
+ "PairSeven": [
+  "Closure"
+ ],
+ "H4Final": [
+  "H4Bridge",
+  "H4Equiv",
+  "H4Verify",
+  "PairSeven",
+  "PeerReduction"
+ ],
+ "H4T0": [
+  "H4Verify"
+ ],
+ "H4T1": [
+  "H4Verify"
+ ],
+ "H4T2": [
+  "H4Verify"
+ ],
+ "H4T3": [
+  "H4Verify"
+ ],
+ "H4T4": [
+  "H4Verify"
+ ],
+ "H4T5": [
+  "H4Verify"
+ ],
+ "H4T6": [
+  "H4Verify"
+ ],
+ "H4T7": [
+  "H4Verify"
+ ],
+ "H4T8": [
+  "H4Verify"
+ ],
+ "H4T9": [
+  "H4Verify"
+ ],
+ "H4T10": [
+  "H4Verify"
+ ],
+ "H4T11": [
+  "H4Verify"
+ ],
+ "H4T12": [
+  "H4Verify"
+ ],
+ "H4T13": [
+  "H4Verify"
+ ],
+ "H4T14": [
+  "H4Verify"
+ ],
+ "H4Cases": [
+  "H4T0",
+  "H4T1",
+  "H4T2",
+  "H4T3",
+  "H4T4",
+  "H4T5",
+  "H4T6",
+  "H4T7",
+  "H4T8",
+  "H4T9",
+  "H4T10",
+  "H4T11",
+  "H4T12",
+  "H4T13",
+  "H4T14"
+ ],
+ "DPTypes": [
+  "Symmetry"
+ ],
+ "Recurrence": [
+  "DPTypes",
+  "Lift"
+ ],
+ "Endpoint": [
+  "DPTypes"
+ ],
+ "Table3": [
+  "Recurrence",
+  "Endpoint"
+ ],
+ "Table5": [
+  "Recurrence",
+  "Endpoint"
+ ],
+ "SevenDPTypes": [
+  "Symmetry"
+ ],
+ "SevenRecurrence": [
+  "SevenDPTypes",
+  "Lift"
+ ],
+ "SevenEndpoint": [
+  "SevenDPTypes"
+ ],
+ "SevenBase": [
+  "SevenRecurrence",
+  "SevenEndpoint"
+ ],
+ "RootH3": [
+  "Closure",
+  "H4Final",
+  "H4Cases",
+  "Table3",
+  "Table5",
+  "SevenBase"
+ ],
+ "Surface0": [
+  "Four"
+ ],
+ "Surface1": [
+  "Four"
+ ],
+ "Surface2": [
+  "Four"
+ ],
+ "Surface3": [
+  "Four"
+ ],
+ "Surface4": [
+  "Four"
+ ],
+ "Surface5": [
+  "Four"
+ ],
+ "Surface6": [
+  "Four"
+ ],
+ "Surface": [
+  "Surface0",
+  "Surface1",
+  "Surface2",
+  "Surface3",
+  "Surface4",
+  "Surface5",
+  "Surface6"
+ ],
+ "RankSix0": [
+  "Mathlib"
+ ],
+ "RankSix1": [
+  "Mathlib"
+ ],
+ "RankSix2": [
+  "Mathlib"
+ ],
+ "RankSix3": [
+  "Mathlib"
+ ],
+ "RankSix4": [
+  "Mathlib"
+ ],
+ "RankSix5": [
+  "Mathlib"
+ ],
+ "RankSix6": [
+  "Mathlib"
+ ],
+ "RankSix7": [
+  "Mathlib"
+ ],
+ "RankSix8": [
+  "Mathlib"
+ ],
+ "RankSix": [
+  "RankSix0",
+  "RankSix1",
+  "RankSix2",
+  "RankSix3",
+  "RankSix4",
+  "RankSix5",
+  "RankSix6",
+  "RankSix7",
+  "RankSix8"
+ ],
+ "SixGeometry": [
+  "High",
+  "Quotient"
+ ],
+ "R34": [
+  "Mathlib"
+ ],
+ "UpperSorted": [
+  "UpperEndpoint",
+  "Permute"
+ ],
+ "FourSorted": [
+  "Four",
+  "Canonical"
+ ],
+ "Network": [
+  "FourSorted",
+  "UpperSorted"
+ ],
+ "PairedRows": [
+  "UpperSorted",
+  "FourSorted",
+  "SixGeometry"
+ ],
+ "Cap4": [
+  "Surface"
+ ],
+ "CapOrbit": [
+  "Cap4",
+  "Canonical"
+ ],
+ "CapBoard": [
+  "CapOrbit"
+ ],
+ "R0": [
+  "Mathlib.Data.Int.Basic",
+  "Mathlib.Logic.Basic"
+ ],
+ "J1": [
+  "Mathlib.Data.Int.Basic",
+  "Mathlib.Logic.Basic",
+  "Mathlib.Tactic.Tauto"
+ ],
+ "R3": [
+  "Mathlib"
+ ],
+ "R4": [
+  "Mathlib"
+ ],
+ "R7": [
+  "Mathlib"
+ ],
+ "R8": [
+  "Mathlib"
+ ],
+ "R10": [
+  "Mathlib"
+ ],
+ "R12": [
+  "Mathlib"
+ ],
+ "R13": [
+  "Mathlib"
+ ],
+ "R14": [
+  "Mathlib"
+ ],
+ "R17": [
+  "Mathlib"
+ ],
+ "R18": [
+  "Mathlib"
+ ],
+ "R23": [
+  "Mathlib"
+ ],
+ "R25": [
+  "Mathlib"
+ ],
+ "R27": [
+  "Mathlib"
+ ],
+ "R28": [
+  "Mathlib"
+ ],
+ "R29": [
+  "Mathlib"
+ ],
+ "R33": [
+  "Mathlib"
+ ],
+ "Trim": [
+  "Mathlib"
+ ]
+}
