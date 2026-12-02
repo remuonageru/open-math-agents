@@ -1,0 +1,11 @@
+{
+  "cheap": 35304,
+  "coarse": 1724,
+  "degree_pair": 11,
+  "large_independent": 222,
+  "reflections": 12234,
+  "stars": 69124,
+  "strong": 44,
+  "max_exceptions": 6,
+  "minimum_gap": 1
+}
