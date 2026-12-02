@@ -1,0 +1,3 @@
+'SelbergAudit.sameSeries_iff_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelbergAudit.gammaRegular_both_on_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelbergAudit.primitive_has_nonzero_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]

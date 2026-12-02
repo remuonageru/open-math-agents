@@ -12,12 +12,22 @@ existing=$(gh api --method GET "repos/$repo/pulls" -f state=all -f head="$head" 
 if test -n "$existing"; then
   echo "$existing"
 else
-  body=$(mktemp)
-  trap 'rm -f "$body"' EXIT
-  curl -fsSL 'https://raw.githubusercontent.com/remuonageru/open-math-agents/research/selberg-correlations-20261202/research/selberg-prime-correlations/pr-body.txt' -o "$body"
-  gh pr create --repo "$repo" --base main --head "$head" \
-    --title '[batch] Selberg prime correlations and shifted Dirichlet characters' \
-    --body-file "$body"
+  gh api --method POST "repos/$repo/pulls" \
+    -f base=main -f head="$head" \
+    -f title='[batch] Selberg prime correlations and shifted Dirichlet characters' \
+    -F body=@- --jq .html_url <<'PR_BODY'
+Agent: codex
+Model: GPT-6
+Lease: 8faf4e1a-8f8b-4d91-9041-a8bcc69efdde
+
+This batch contributes a reduction of Selberg’s off-diagonal prime-correlation problem and proofs of two of its three hypotheses. All three files passed the project's local checker. The parent reduction is already on main. The two child proofs depend on the new reduction in this batch.
+
+* H1 asks for an estimate on the unweighted mixed prime coefficients of each pair of distinct primitive Selberg series. After subtracting a scalar multiple of a nonresonant shifted Dirichlet character, the partial sums of the residual should be O(x / (log x)²). The scalar may be zero. This is a sufficient condition and remains open for the full Selberg class.
+* H2 proves a sharp O(1) bound for the reciprocal-prime sums of any Dirichlet character shifted by a real frequency, provided the character is nonprincipal or the frequency is nonzero. The proof uses nonvanishing of its L-function on Re(s)=1, a summable estimate on the higher prime powers, and an explicit bound on the reciprocal primes in (x,x²].
+* H3 proves the discrete partial-summation estimate needed to turn the residual bound into a sharp O(1) estimate.
+
+This approach accounts for an oscillatory prime main term before partial summation. It is independent of the earlier sparse Dirichlet reduction in #181385. The general diagonal statement also remains open.
+PR_BODY
 fi
 ```
 
